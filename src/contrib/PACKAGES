@@ -2655,7 +2655,7 @@ Imports: pkgdown (>= 1.6.0), pegboard (>= 0.7.0), cli (>= 3.4.0),
 Suggests: testthat (>= 3.0.0), covr, brio, xml2, xslt, jsonlite,
         sessioninfo, mockr, pak, varnish (>= 1.0.9)
 License: MIT + file LICENSE
-MD5sum: 7bb80c46df9fe0aa3426d0c07e9a868e
+MD5sum: 5989a473025e359e26cd6cde3e07bd7c
 NeedsCompilation: no
 
 Package: sandpaper
